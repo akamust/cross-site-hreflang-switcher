@@ -4,7 +4,8 @@
  * Description: Manages hreflang tags across a multi-domain setup and provides a country switcher shortcode.
  * Version: 2.0.1
  * Author: Gemini
- * License: GPL-2.0+
+ * License: GPLv2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: cshs
  * Domain Path: /languages
  */

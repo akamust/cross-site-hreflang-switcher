@@ -23,3 +23,7 @@ And both sites have the same page/post structure (e.g., `.../my-awesome-post/`),
 ## How it works
 
 The plugin adds a simple settings page where you can define the language and URL for each of your sites. Once configured, it will automatically generate the appropriate `<link rel="alternate" hreflang="..." href="...">` tags on every page.
+
+## License
+
+This plugin is licensed under the GPLv2 or later. See the [LICENSE](LICENSE) file for more details.
