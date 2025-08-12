@@ -1,0 +1,19 @@
+# WordPress
+/wp-admin/
+/wp-content/
+/wp-includes/
+/xmlrpc.php
+/wp-*.php
+!/wp-content/plugins/
+/wp-content/themes/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
